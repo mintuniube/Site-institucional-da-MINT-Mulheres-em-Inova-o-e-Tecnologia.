@@ -24,6 +24,7 @@ const DashboardPage = lazy(() => import("@/pages/admin/dashboard"));
 const NewsFormPage = lazy(() => import("@/pages/admin/news-form"));
 const EventFormPage = lazy(() => import("@/pages/admin/event-form"));
 const NotFoundPage = lazy(() => import("@/pages/not-found"));
+const CurriculoPage = lazy(() => import("@/pages/curriculo"));
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -44,6 +45,7 @@ createRoot(document.getElementById("root")!).render(
               <Route path="labs" element={<LabsPage />} />
               <Route path="projetos" element={<ProjectsPage />} />
               <Route path="comunidade" element={<CommunityPage />} />
+              <Route path="curriculo" element={<CurriculoPage />} />
               <Route path="contato" element={<ContactPage />} />
               <Route path="entrar" element={<AuthPage />} />
               <Route path="perfil" element={<ProfilePage />} />

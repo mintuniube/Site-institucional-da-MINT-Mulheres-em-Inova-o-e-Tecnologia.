@@ -38,6 +38,7 @@ export const NAV_LINKS = [
   { to: "/noticias", label: "Notícias" },
   { to: "/eventos", label: "Eventos" },
   { to: "/trilhas", label: "Trilhas" },
+  { to: "/curriculo", label: "Currículo" },
   { to: "/iniciativas", label: "Iniciativas" },
   { to: "/labs", label: "MINT Labs" },
   { to: "/comunidade", label: "Comunidade" },

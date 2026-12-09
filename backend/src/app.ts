@@ -5,6 +5,7 @@ import morgan from "morgan";
 import { env } from "./env";
 import { authRouter } from "./routes/auth";
 import { contentRouter } from "./routes/content";
+import { vagasRouter } from "./routes/vagas";
 import { contactRouter } from "./routes/contact";
 import { adminRouter } from "./routes/admin";
 import { errorHandler } from "./middleware/errors";
@@ -23,6 +24,7 @@ app.get("/api/health", (_req, res) => {
 app.use("/api/auth", authRouter);
 app.use("/api/contact", contactRouter);
 app.use("/api/admin", adminRouter);
+app.use("/api/vagas", vagasRouter);
 app.use("/api", contentRouter);
 
 app.use((_req, res) => {

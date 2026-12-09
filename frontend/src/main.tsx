@@ -45,6 +45,7 @@ createRoot(document.getElementById("root")!).render(
               <Route path="labs" element={<LabsPage />} />
               <Route path="projetos" element={<ProjectsPage />} />
               <Route path="comunidade" element={<CommunityPage />} />
+              <Route path="curriculo" element={<CurriculoPage />} />
               <Route path="contato" element={<ContactPage />} />
               <Route path="entrar" element={<AuthPage />} />
               <Route path="perfil" element={<ProfilePage />} />

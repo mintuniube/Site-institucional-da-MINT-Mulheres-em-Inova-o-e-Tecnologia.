@@ -24,6 +24,7 @@ const DashboardPage = lazy(() => import("@/pages/admin/dashboard"));
 const NewsFormPage = lazy(() => import("@/pages/admin/news-form"));
 const EventFormPage = lazy(() => import("@/pages/admin/event-form"));
 const NotFoundPage = lazy(() => import("@/pages/not-found"));
+const CurriculoPage = lazy(() => import("@/pages/curriculo"));
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
